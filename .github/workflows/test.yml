@@ -22,5 +22,18 @@ jobs:
           java-version: '17'
           cache: maven
 
+      - name: Create test database
+        run: |
+          mkdir -p /tmp/SDET-SQL
+          sqlite3 /tmp/SDET-SQL/practice.db \
+            "CREATE TABLE customers (customer_id INTEGER PRIMARY KEY, name TEXT NOT NULL, email TEXT UNIQUE, city TEXT, phone TEXT);
+             INSERT INTO customers VALUES (1, 'Ananya', 'ananya@gmail.com', 'Chennai', '9876543210');
+             INSERT INTO customers VALUES (2, 'Rahul', 'rahul@gmail.com', 'Bangalore', '9876543211');
+             INSERT INTO customers VALUES (3, 'Priya', 'priya@yahoo.com', 'Chennai', NULL);
+             INSERT INTO customers VALUES (4, 'Arjun', 'arjun@gmail.com', 'Mumbai', '9876543213');
+             INSERT INTO customers VALUES (5, 'Meera', 'meera@yahoo.com', 'Delhi', NULL);
+             INSERT INTO customers VALUES (6, 'Karan', 'karan@gmail.com', 'Bangalore', '9876543215');
+             INSERT INTO customers VALUES (7, 'Divya', 'divya@gmail.com', 'Kochi', NULL);"
+
       - name: Run Maven tests
         run: mvn test
