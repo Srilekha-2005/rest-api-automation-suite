@@ -35,8 +35,20 @@ jobs:
              INSERT INTO customers VALUES (6, 'Karan', 'karan@gmail.com', 'Bangalore', '9876543215');
              INSERT INTO customers VALUES (7, 'Divya', 'divya@gmail.com', 'Kochi', NULL);"
 
+      - name: Verify API secret
+        env:
+          API_KEY: ${{ secrets.PRACTICE_API_KEY }}
+        run: |
+          if [ -n "$API_KEY" ]; then
+            echo "API secret is available"
+          else
+            echo "API secret is missing"
+            exit 1
+          fi
+
       - name: Run Maven tests
         run: mvn test
+
       - name: Upload Surefire Reports
         if: always()
         uses: actions/upload-artifact@v4
