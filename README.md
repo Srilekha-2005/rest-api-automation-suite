@@ -1,6 +1,6 @@
 
 # REST API Automation Test Suite
-
+[![API Automation Tests](https://github.com/Srilekha-2005/rest-api-automation-suite/actions/workflows/test.yml/badge.svg)](https://github.com/Srilekha-2005/rest-api-automation-suite/actions/workflows/test.yml)
 ## Overview
 A REST API automation testing project built using Java,
 RestAssured, TestNG and Maven.
@@ -46,3 +46,4 @@ mvn clean test
 https://jsonplaceholder.typicode.com/
 
 Note: JSONPlaceholder is a mock API used for testing.
+CI workflow verification practice.
