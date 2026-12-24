@@ -1,6 +1,6 @@
 
 # REST API Automation Test Suite
-
+[![API Automation Tests](https://github.com/Srilekha-2005/rest-api-automation-suite/actions/workflows/test.yml/badge.svg)](https://github.com/Srilekha-2005/rest-api-automation-suite/actions/workflows/test.yml)
 ## Overview
 A REST API automation testing project built using Java,
 RestAssured, TestNG and Maven.
