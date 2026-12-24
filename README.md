@@ -46,3 +46,4 @@ mvn clean test
 https://jsonplaceholder.typicode.com/
 
 Note: JSONPlaceholder is a mock API used for testing.
+CI workflow verification practice.
